@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use MetaOrigami materials in academic work, please cite the project as described in the repository README."
+title: "MetaOrigami: Origami-Inspired Meta-Structures, Parametric CAD and Digital Fabrication"
+type: dataset
+authors:
+  - family-names: "Dias"
+    given-names: "Ana Beatriz Alencar"
+  - family-names: "Cunha Jr"
+    given-names: "Americo"
+repository-code: "https://github.com/americocunhajr/MetaOrigami"
+url: "https://metaorigami.org/"
+license: MIT
+abstract: "Research resources for Miura-ori and Kresling origami geometry, parametric CAD models, DXF crease patterns and digital fabrication."
+keywords:
+  - origami metamaterials
+  - Miura-ori
+  - Kresling
+  - parametric CAD
+  - crease patterns
+  - digital fabrication

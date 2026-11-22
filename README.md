@@ -13,6 +13,7 @@
 ### Table of Contents
 
 - [Overview](#overview)
+- [Research resources](#research-resources)
 - [Research Approach](#research-approach)
 - [Miura-ori](#miura-ori)
 - [Miura-ori CAD Model](#miura-ori-cad-model)
@@ -54,6 +55,12 @@ The work combines:
 The main architecture investigated is the **Miura-ori** pattern.  
 The **Kresling** pattern is studied as a complementary cylindrical origami
 geometry with a more strongly coupled parametrization.
+
+---
+
+### Research resources
+
+The [MetaOrigami resources catalogue](https://metaorigami.org/resources/) provides direct access to the available Miura-ori CAD models, 7 × 4 crease pattern, geometric study documents and exploratory Kresling DXF files. It also summarizes the digital fabrication experiments and distinguishes available downloads from project work not yet deposited in this repository.
 
 ---
 

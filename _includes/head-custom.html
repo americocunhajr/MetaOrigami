@@ -14,3 +14,81 @@ window.MathJax = {
   defer
   src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
 </script>
+
+{% if page.url == '/' or page.url == '/index.html' or page.name == 'README.md' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://metaorigami.org/#project",
+      "name": "MetaOrigami: Origami-Inspired Meta-Structures, Parametric CAD and Digital Fabrication",
+      "alternateName": "MetaOrigami",
+      "description": "Undergraduate research project on Miura-ori and Kresling origami-inspired meta-structures, parametric CAD, crease-pattern design, tessellation and digital fabrication.",
+      "url": "https://metaorigami.org/",
+      "mainEntityOfPage": "https://metaorigami.org/",
+      "image": "https://metaorigami.org/logo/MetaOrigamiCover.png",
+      "license": "https://github.com/americocunhajr/MetaOrigami/blob/main/LICENSE",
+      "datePublished": "2026",
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "Ana Beatriz Alencar Dias"
+        },
+        {
+          "@type": "Person",
+          "name": "Americo Cunha Jr"
+        }
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Miura-ori"
+        },
+        {
+          "@type": "Thing",
+          "name": "Kresling origami"
+        },
+        {
+          "@type": "Thing",
+          "name": "Origami-inspired metamaterials"
+        },
+        {
+          "@type": "Thing",
+          "name": "Digital fabrication"
+        }
+      ],
+      "hasPart": [
+        {
+          "@type": "CreativeWork",
+          "name": "Miura-ori 7×4 parametric CAD model",
+          "url": "https://github.com/americocunhajr/MetaOrigami/blob/main/FusionGeometries/Modelo_3D/MiuriOri/MiuriOri_7x4.f3d"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Miura-ori 7×4 crease pattern",
+          "url": "https://github.com/americocunhajr/MetaOrigami/blob/main/FusionGeometries/Modelo_dxf_dwg/CreasePattern/MiuraOri/MiuraOri_7x4.dxf"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Kresling crease-pattern working files",
+          "url": "https://github.com/americocunhajr/MetaOrigami/blob/main/KreslingArrayCreasePattern.dxf"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://metaorigami.org/resources/#catalogue",
+      "name": "MetaOrigami research resources",
+      "description": "Miura-ori parametric CAD models, printable crease patterns, Kresling origami DXF files and digital fabrication studies.",
+      "url": "https://metaorigami.org/resources/",
+      "about": {
+        "@id": "https://metaorigami.org/#project"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+{% endif %}

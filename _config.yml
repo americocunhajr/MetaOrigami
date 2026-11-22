@@ -7,3 +7,15 @@ highlighter: rouge
 
 kramdown:
   syntax_highlighter: rouge
+
+# Search-engine and social-sharing metadata
+title: "MetaOrigami — Origami-Inspired Metamaterials and Parametric CAD"
+description: "Research resources for Miura-ori and Kresling origami metamaterials: parametric Fusion 360 CAD, STL and OBJ geometries, DXF crease patterns and digital fabrication."
+url: "https://metaorigami.org"
+lang: en
+image: /logo/MetaOrigamiCover.png
+
+# GitHub Pages: SEO metadata and automatically generated XML sitemap
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
